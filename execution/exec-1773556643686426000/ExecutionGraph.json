@@ -1,0 +1,1 @@
+{"execution_id":"exec-1773556643686426000","environment_hash":"env-1773556643","command":["echo","Hello World with process tracking"],"timing":{"start_ms":1773556643683,"duration_ms":3},"exit_status":0,"stdout":"Hello World with process tracking\n","process_tree":[{"pid":1,"cmd":"echo"}],"fs_diffs":[{"path":"/tmp/test-output.txt","op":"CREATE"}],"network_calls":[]}
