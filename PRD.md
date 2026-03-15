@@ -1,4 +1,4 @@
-# PRD: Autonomous Agent Sandbox (Codename: AgentBox)
+# PRD: Autonomous Agent Sandbox (Codename: Elora)
 _Date: 2026-02-26_
 
 ---
@@ -6,14 +6,14 @@ _Date: 2026-02-26_
 # 1. YC-Style Narrative Framing
 
 ## What We’re Building
-AgentBox is the autonomous execution substrate for AI agents.
+Elora is the autonomous execution substrate for AI agents.
 
 Today, agents are increasingly given access to production systems with little determinism, weak isolation, and no structured learning from execution history.
 
 We’re building:
 > A deterministic, policy-aware, self-healing and self-learning sandbox runtime for AI systems.
 
-If Kubernetes orchestrates containers, AgentBox orchestrates cognition.
+If Kubernetes orchestrates containers, Elora orchestrates cognition.
 
 ---
 
@@ -397,7 +397,7 @@ Writes:
 
 Counselors-style integration enables BYO models by invoking **official local CLIs** the user already installed, instead of integrating each provider API.
 
-This means AgentBox can support:
+This means Elora can support:
 - Claude Code
 - Codex CLI
 - Gemini CLI

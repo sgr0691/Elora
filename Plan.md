@@ -1,4 +1,4 @@
-Plan.md: MVP Plan for AgentBox (phase-based, multi-agent driven)
+Plan.md: MVP Plan for Elora (phase-based, multi-agent driven)
 
 Overview
 - Goal: define the MVP plan with a robust local/Docker sandbox path, a clearly defined Cloudflare boundary, and a concrete end-to-end MVP gate.

@@ -1,9 +1,9 @@
-# AGENTS.md - Elora (AgentBox)
+# AGENTS.md - Elora
 
 ## Project Overview
 
-Elora (codename: AgentBox) is a deterministic sandbox runtime for AI agents. It provides:
-- CLI (`agentbox`) for running commands in ephemeral sandboxes
+Elora is a deterministic sandbox runtime for AI agents. It provides:
+- CLI (`elora`) for running commands in ephemeral sandboxes
 - Sandbox Runtime Worker for execution and tracing
 - Cloudflare Control Plane for session orchestration
 

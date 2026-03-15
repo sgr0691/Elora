@@ -19,17 +19,17 @@ func Execute() error {
 }
 
 var rootCmd = &cobra.Command{
-	Use:   "agentbox",
-	Short: "AgentBox - Deterministic sandbox runtime for AI agents",
-	Long: `AgentBox provides a CLI for running commands in ephemeral sandboxes,
+	Use:   "elora",
+	Short: "Elora - Deterministic sandbox runtime for AI agents",
+	Long: `Elora provides a CLI for running commands in ephemeral sandboxes,
 replaying executions, comparing results, and analyzing AI agent behavior.
 
-For more information, visit https://github.com/agentbox/elora`,
+For more information, visit https://github.com/sgr0691/Elora`,
 	SilenceUsage: true,
 }
 
 func init() {
-	rootCmd.PersistentFlags().StringVar(&cfgFile, "config", "", "config file (default: ./agentbox.yaml)")
+	rootCmd.PersistentFlags().StringVar(&cfgFile, "config", "", "config file (default: ./elora.yaml)")
 	rootCmd.PersistentFlags().BoolVarP(&verbose, "verbose", "v", false, "enable verbose output")
 	rootCmd.PersistentFlags().BoolVar(&json, "json", false, "output in JSON format")
 

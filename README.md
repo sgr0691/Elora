@@ -1,10 +1,10 @@
-# AgentBox
+# Elora
 
 Deterministic sandbox runtime for AI agents.
 
-## What is AgentBox?
+## What is Elora?
 
-AgentBox provides a CLI for running commands in ephemeral sandboxes, replaying executions, comparing results, and analyzing AI agent behavior.
+Elora provides a CLI for running commands in ephemeral sandboxes, replaying executions, comparing results, and analyzing AI agent behavior.
 
 ## Features
 
@@ -25,7 +25,7 @@ Or build from source:
 ```bash
 git clone https://github.com/sgr0691/Elora.git
 cd Elora
-go build -o bin/agentbox ./cmd/agentbox
+go build -o bin/elora ./cmd/elora
 ```
 
 ## Quick Start
@@ -33,7 +33,7 @@ go build -o bin/agentbox ./cmd/agentbox
 ### Run a command
 
 ```bash
-agentbox run -- echo "Hello World"
+elora run -- echo "Hello World"
 ```
 
 This creates an execution with ID and saves artifacts to `execution/<exec-id>/`.
@@ -41,7 +41,7 @@ This creates an execution with ID and saves artifacts to `execution/<exec-id>/`.
 ### Replay an execution
 
 ```bash
-agentbox replay exec-1234567890
+elora replay exec-1234567890
 ```
 
 Verifies determinism by re-running and comparing results.
@@ -49,7 +49,7 @@ Verifies determinism by re-running and comparing results.
 ### Consult with AI providers
 
 ```bash
-agentbox consult --execution exec-1234567890 --providers claude,codex
+elora consult --execution exec-1234567890 --providers claude,codex
 ```
 
 Analyzes the execution graph using AI providers.
@@ -57,7 +57,7 @@ Analyzes the execution graph using AI providers.
 ### Explain an execution
 
 ```bash
-agentbox explain exec-1234567890
+elora explain exec-1234567890
 ```
 
 Generates a human-readable summary.
@@ -65,12 +65,12 @@ Generates a human-readable summary.
 ### Compare executions
 
 ```bash
-agentbox diff exec-1234567890 exec-0987654321
+elora diff exec-1234567890 exec-0987654321
 ```
 
 ## Artifacts
 
-AgentBox generates the following artifacts per execution:
+Elora generates the following artifacts per execution:
 
 ```
 execution/<execution_id>/
